@@ -1,0 +1,7 @@
+.idea
+.vscode
+/vendor/
+/.env
+/storage/
+Src/Logger/*.log
+composer.phar
